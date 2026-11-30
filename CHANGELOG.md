@@ -1,3 +1,15 @@
+## [1.1.0](https://github.com/AGORA-AI-Software/sdk/compare/v1.0.5...v1.1.0) (2026-11-30)
+
+### Features
+
+* public webhook observability API — OpenAPI spec v1.1.0, SDKs, AI skill ([#16](https://github.com/AGORA-AI-Software/sdk/issues/16)) ([a2f453c](https://github.com/AGORA-AI-Software/sdk/commit/a2f453cf9597044893b829ac599ce81baf74d4c4))
+* **skills:** ✨ expand AI-agent skills to all 38 live endpoints and add IBM Bob support ([#18](https://github.com/AGORA-AI-Software/sdk/issues/18)) ([1d86148](https://github.com/AGORA-AI-Software/sdk/commit/1d8614805e6b50e1c8e82c66df4d5a5d0680e034))
+
+### Bug Fixes
+
+* **release:** 🐛 🚀 allow idempotent version updates in set-release-version.mjs ([#20](https://github.com/AGORA-AI-Software/sdk/issues/20)) ([c94b94e](https://github.com/AGORA-AI-Software/sdk/commit/c94b94eb50fe43b9261d585d19790de9c444c458))
+* **skills:** 🐛 correct audited SDK, Restish, enum, manifest, and lint accuracy issues ([#19](https://github.com/AGORA-AI-Software/sdk/issues/19)) ([7b0917d](https://github.com/AGORA-AI-Software/sdk/commit/7b0917da381e8f7af4033dca58393916320764cf))
+
 ## [1.0.5](https://github.com/AGORA-AI-Software/sdk/compare/v1.0.4...v1.0.5) (2026-06-17)
 
 ### Bug Fixes
