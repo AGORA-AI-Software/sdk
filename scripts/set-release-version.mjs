@@ -15,11 +15,13 @@ function updateJson(path, mutator) {
 
 function replace(path, pattern, value) {
   const before = fs.readFileSync(path, "utf8");
-  const after = before.replace(pattern, value);
-  if (after === before) {
+  if (before.search(pattern) === -1) {
     throw new Error(`No version replacement matched in ${path}`);
   }
-  fs.writeFileSync(path, after);
+  const after = before.replace(pattern, value);
+  if (after !== before) {
+    fs.writeFileSync(path, after);
+  }
 }
 
 updateJson("package.json", (data) => {
